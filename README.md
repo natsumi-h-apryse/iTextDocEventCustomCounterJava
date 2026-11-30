@@ -2,6 +2,8 @@
 
 参照: [iText KB「Volume Counter FAQs」](https://kb.itextpdf.com/itext/volume-counter-faqs)
 
+.NET(C#)版: [iTextDocEventCustomCounterDotNet](https://github.com/natsumi-h-apryse/iTextDocEventCustomCounterDotNet)(同じシナリオ・同じログ形式)
+
 ## 1. 使用バージョン(2026-11-30 時点で確認)
 
 | artifact                                                 | version | 確認元                                                                        |
