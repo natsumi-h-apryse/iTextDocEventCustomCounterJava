@@ -1,0 +1,22 @@
+# --- Logs / run output (events.jsonl, summary.json, generated PDFs) ---
+out/
+*.jsonl
+*.log
+
+# --- License keys (never commit) ---
+itextKey*.json
+*license*.json
+*License*.json
+# local config that points to the license file
+poc.properties
+
+prompt.md
+
+# --- Build output ---
+target/
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+*.iml
+.DS_Store

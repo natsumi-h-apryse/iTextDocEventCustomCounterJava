@@ -1,0 +1,3 @@
+# Copy to poc.properties (or use env vars ITEXT_LICENSE_FILE / POC_OUTPUT_DIR instead)
+itext.license.file=/path/to/your/itext-trial-license.json
+poc.output.dir=out
